@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vansh | Creative producer and video editor</title>
+<meta name="description" content="Vansh scripts, shoots, presents and edits short-form video and brand content. Watch his reels, see the numbers behind them, and read his work history.">
+<meta property="og:title" content="Vansh | Creative producer and video editor">
+<meta property="og:description" content="Reels, brand work and work history. Scripted, shot, presented and edited end to end.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A5566">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 32'%3E%3Crect width='18' height='32' rx='2' fill='%23E4472B'/%3E%3Cpath d='M3 7h4l2 13 2-13h4l-4 18H7z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Anybody";src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/anybody@6.0.1/files/anybody-latin-standard-normal.woff2") format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"Familjen Grotesk";src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/familjen-grotesk@6.0.1/files/familjen-grotesk-latin-wght-normal.woff2") format("woff2");font-weight:400 700;font-display:swap}
+:root{
+  --wall:#0A5566; --wall-deep:#073F4D; --rim:#8FD9E3; --paper:#E9F1F3; --ink:#0B2730; --soft:#47636C; --line:#BDD0D5; --signal:#E4472B;
+  --display:"Anybody","Arial Narrow",Arial,sans-serif; --text:"Familjen Grotesk","Helvetica Neue",Arial,sans-serif;
+  --gut:clamp(16px,4vw,56px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.55 var(--text)}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:var(--gut)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+h2{font:800 clamp(2rem,4.6vw,3.4rem)/1.02 var(--display);font-stretch:75%;letter-spacing:-.01em;text-wrap:balance}
+h3{font:700 1.5rem/1.15 var(--display);font-stretch:80%}
+.lead{max-width:58ch;margin-top:14px;color:var(--soft)}
+section{padding-block:clamp(56px,8vw,104px)}
+
+/* opening */
+.top{background:var(--wall);color:#fff;padding-block:20px clamp(40px,6vw,72px)}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px;font-weight:600;font-size:1rem}
+nav a{padding-block:8px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.name{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(5px,1vw,14px);margin-top:clamp(12px,2vw,24px)}
+.frame{position:relative;background:var(--wall-deep);border-radius:clamp(4px,.7vw,10px);overflow:hidden;aspect-ratio:9/14}
+.frame svg{display:block;width:100%;height:100%}
+.frame svg{object-fit:fill}
+.frame path{fill:var(--rim)}
+.f2{background:#0E6B80}.f3{background:var(--signal)}.f4{background:#0E6B80}
+.f2 path,.f4 path{fill:#fff}.f3 path{fill:#fff}
+.frame i{position:absolute;left:8.9%;right:8.9%;bottom:4%;height:clamp(2px,.35vw,4px);background:rgba(255,255,255,.28);border-radius:9px;overflow:hidden}
+.frame i::after{content:"";position:absolute;inset:0;background:#fff;transform-origin:left;transform:scaleX(1)}
+.frame.on i::after{background:var(--ink);animation:none!important;transform:scaleX(var(--at,0))}
+@media (prefers-reduced-motion:no-preference){
+  .frame i::after{animation:play .7s linear both}
+  .f2 i::after{animation-delay:.7s}.f3 i::after{animation-delay:1.4s}.f4 i::after{animation-delay:2.1s}.f5 i::after{animation-delay:2.8s}
+  @keyframes play{from{transform:scaleX(0)}}
+}
+.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:28px clamp(28px,6vw,88px);margin-top:clamp(28px,4vw,48px);align-items:start}
+.say{font:600 clamp(1.5rem,3.1vw,2.35rem)/1.16 var(--display);font-stretch:85%;text-wrap:pretty}
+.intro p+p{margin-top:0}
+.side{color:#D5EBEF}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-block;padding:12px 20px;border-radius:6px;font-weight:700;text-decoration:none;background:#fff;color:var(--ink)}
+.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px var(--rim)}
+.btn:hover{text-decoration:underline}
+
+/* looping video inside the name */
+.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.12)}
+.frame svg{position:relative;overflow:visible}
+.frame.on path{fill:var(--rim);fill-rule:evenodd}
+.frame.f2.on path,.frame.f4.on path{fill:#fff}
+.frame.f3.on path{fill:var(--signal)}
+.frame.on i{background:rgba(11,39,48,.3)}
+.stop{margin-top:12px;padding:6px 0;border:0;background:none;color:#fff;font:600 1rem/1.4 var(--text);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+
+/* reels */
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(326px,100%),1fr));gap:24px;margin-top:36px;align-items:start}
+.reel{min-width:0}
+.reel[hidden]{display:none}
+.poster{display:flex;flex-direction:column;aspect-ratio:4/5;padding:24px;border-radius:10px;background:var(--wall);color:#fff;text-decoration:none}
+.reel:nth-child(3n+2) .poster{background:var(--wall-deep)}
+.reel:nth-child(4n+1) .poster{background:#0E6B80}
+.poster b{font:800 clamp(3.4rem,7vw,5rem)/.88 var(--display);font-stretch:55%}
+.poster span{font-weight:600}
+.poster span:last-child{margin-top:auto}
+.poster b+span:not(:last-child){margin-top:12px}
+.poster:hover span:last-child{text-decoration:underline}
+.reel .instagram-media{margin:0!important;width:100%!important;max-width:none!important;min-width:0!important;border-radius:10px!important}
+.clip{position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:var(--wall-deep)}
+.clip video{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.clip .ctl{position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:8px}
+.clip button{padding:9px 14px;border:0;border-radius:6px;background:#fff;color:var(--ink);font:700 1rem/1.2 var(--text);cursor:pointer}
+.clip button:hover{text-decoration:underline}
+.under{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;margin-top:10px;font-weight:600}
+.more{margin-top:28px;padding:12px 20px;border:2px solid var(--ink);border-radius:6px;background:none;color:var(--ink);font:700 1.0625rem/1.4 var(--text);cursor:pointer}
+.more:hover{background:var(--ink);color:#fff}
+
+/* numbers */
+.nums{background:#fff}
+.nums table{width:100%;border-collapse:collapse;margin-top:36px;font-variant-numeric:tabular-nums}
+.nums th,.nums td{padding:14px 12px 14px 0;text-align:left;vertical-align:baseline;border-bottom:1px solid var(--line)}
+.nums thead th{font:700 1.25rem/1.2 var(--display);font-stretch:80%}
+.nums thead th,.nums thead td{border-bottom:2px solid var(--ink)}
+.nums tbody th{font-weight:400;color:var(--soft);width:34%}
+.nums td{font-weight:600}
+.nums .big td{font:800 clamp(1.9rem,5.4vw,4rem)/1 var(--display);font-stretch:65%;padding-block:20px}
+.note{margin-top:16px;color:var(--soft);font-size:1rem;max-width:70ch}
+
+/* brand work and history */
+.rows{margin-top:36px;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px clamp(24px,5vw,72px);padding-block:26px;border-bottom:1px solid var(--line)}
+.row p{max-width:64ch}
+.kind{color:var(--soft);margin-top:4px}
+.row li{position:relative;padding-left:20px;max-width:66ch}
+.row li+li{margin-top:8px}
+.row li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:3px;background:var(--signal)}
+.skills{background:#fff}
+.skills dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,6vw,88px);margin-top:32px}
+.skills dt{font:700 1.25rem/1.2 var(--display);font-stretch:80%}
+.skills dd{margin-top:6px;color:var(--soft)}
+.end{background:var(--wall);color:#fff}
+.end a.mail{display:inline-block;margin-top:20px;font:700 clamp(1.25rem,4.4vw,3rem)/1.1 var(--display);font-stretch:75%;overflow-wrap:anywhere}
+.end ul{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;font-weight:600}
+.end li a{display:inline-block;padding-block:6px}
+@media (max-width:760px){
+  body{font-size:1.0625rem}
+  nav{justify-content:space-between;gap:0 12px;font-size:.95rem}
+  .intro,.row,.skills dl{grid-template-columns:minmax(0,1fr)}
+  .nums tbody th{width:30%}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Page">
+      <a href="#reels">Reels</a><a href="#numbers">Numbers</a><a href="#brands">Brand work</a><a href="#history">History</a><a href="#contact">Contact</a>
+    </nav>
+    <h1 class="sr">Vansh, creative producer and video editor</h1>
+    <div class="name" aria-hidden="true">
+      <div class="frame f1"><svg viewBox="0 0 180 320" focusable="false"><path d="M36.6 286H143.4L164 16H95.4L90.4 241.5H89.6L84.6 16H16Z"/></svg><i></i></div>
+      <div class="frame f2"><svg viewBox="0 0 180 320" focusable="false"><path d="M16 286H85.1L86.8 220.3H93.4L94.8 286H164L143.8 16H35.4ZM86.6 175.2 89.4 60.8H90.6L93.6 175.2Z"/></svg><i></i></div>
+      <div class="frame f3"><svg viewBox="0 0 180 320" focusable="false"><path d="M16 286H69.4V61H70.8L78.7 286H164V16H110.3L109 239.1H108.3L99.7 16H16Z"/></svg><i></i></div>
+      <div class="frame f4"><svg viewBox="0 0 180 320" focusable="false"><path d="M89.8 286Q164.2 286 164 255.1Q163.8 224.3 163.8 201Q163.8 168.2 155.6 156.1Q147.4 144 109.5 127.5Q90.8 119.5 88.6 113.6Q86.4 107.8 86.4 85.2Q86.4 71.3 86.2 65.7Q86 60.2 89.8 60.2Q93.2 60.2 93 65.7Q92.8 71.1 92.8 111.1H163Q163 79.1 163.2 47.6Q163.4 16 90.2 16Q15.8 16 16.1 46Q16.3 75.9 16.3 99.4Q16.3 131.5 24.5 145.4Q32.7 159.4 72.9 176.2Q89.2 183.4 91 190.1Q92.8 196.8 92.8 215.9Q92.8 231.6 93 236.7Q93.2 241.8 89.6 241.8Q86.4 241.8 86.2 236.5Q86 231.2 86 190H16.2Q16.2 226.3 16 256.2Q15.8 286 89.8 286Z"/></svg><i></i></div>
+      <div class="frame f5"><svg viewBox="0 0 180 320" focusable="false"><path d="M16 286H86.9V172.7H93.1V286H164V16H93.1V127.6H86.9V16H16Z"/></svg><i></i></div>
+    </div>
+    <button class="stop" id="stop" type="button" hidden>Pause the videos</button>
+    <div class="intro">
+      <p class="say">I script, shoot, present and edit video, from the first idea to the final cut.</p>
+      <div class="side">
+        <p>Creative producer and video editor in Gurugram, open to Bengaluru. I work across reels, brand films, motion graphics and CGI.</p>
+        <div class="acts">
+          <a class="btn" href="#reels">Watch the reels</a>
+          <a class="btn alt" href="Vansh_Resume_Web.pdf">Open my resume</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="reels">
+  <div class="wrap">
+    <h2>Reels I made end to end</h2>
+    <p class="lead">Cinema stories for The Creative Cult. I scripted, shot and edited each one. More are on <a href="https://www.instagram.com/thecreativecult.in/">@thecreativecult.in</a>.</p>
+    <div class="reels" id="reel-list"></div>
+    <button class="more" id="more" type="button" hidden>Show all reels</button>
+    <noscript><p class="lead"><a href="https://www.instagram.com/thecreativecult.in/">Watch the reels on Instagram</a></p></noscript>
+  </div>
+</section>
+
+<section class="nums" id="numbers">
+  <div class="wrap">
+    <h2>Two reels in numbers</h2>
+    <p class="lead">Together they passed 1.17 million views. These figures come straight from Instagram Insights.</p>
+    <table>
+      <thead><tr><td><span class="sr">Measure</span></td><th scope="col">“No CGI?”</th><th scope="col">Spider-Man</th></tr></thead>
+      <tbody>
+        <tr class="big"><th scope="row">Views</th><td>780,607</td><td>397,030</td></tr>
+        <tr><th scope="row">Viewers</th><td>669,112</td><td>344,867</td></tr>
+        <tr><th scope="row">Average watch time</th><td>30 seconds</td><td>28 seconds</td></tr>
+        <tr><th scope="row">Likes</th><td>79.7K</td><td>15K</td></tr>
+        <tr><th scope="row">Shares</th><td>15.8K</td><td>2.6K</td></tr>
+        <tr><th scope="row">Saves</th><td>5.9K</td><td>611</td></tr>
+        <tr><th scope="row">New followers</th><td>450</td><td>160</td></tr>
+        <tr><th scope="row">Skip rate</th><td>25.7%</td><td>21.3%</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Instagram marked both skip rates as lower, and both like and share rates as higher, than usual. “No CGI?” also drew 175K views through translations in 13 languages. Read from Insights in December 2026.</p>
+  </div>
+</section>
+
+<section id="brands">
+  <div class="wrap">
+    <h2>Brand work</h2>
+    <div class="rows">
+      <article class="row"><div><h3>TVS RONIN</h3><p class="kind">Instagram reel, 3M+ views</p></div>
+        <p>Conceptualised and produced a reel with the RONIN team and brand manager, built from original sketches, bike transitions and motion graphics.</p></article>
+      <article class="row"><div><h3>Zingbus</h3><p class="kind">Instagram reel</p></div>
+        <p>Worked with the marketing team on a reel around what sets the brand apart, using fast editing, transitions and motion graphics.</p></article>
+      <article class="row"><div><h3>XYXX and entrepreneur brands</h3><p class="kind">Video advertising</p></div>
+        <p>Produced brand reels for XYXX and for individual entrepreneurs.</p></article>
+      <article class="row"><div><h3>Premas Biotech</h3><p class="kind">Conference backdrop</p></div>
+        <p>Designed a conference backdrop that carried the company’s identity through type, colour and layout.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="history" style="padding-top:0">
+  <div class="wrap">
+    <h2>Work history</h2>
+    <div class="rows">
+      <article class="row"><div><h3>Indian Startup School</h3><p class="kind">Content Strategist<br>Dec 2026 to present, Gurugram</p></div>
+        <ul><li>Content strategy for a founder-education and incubation school that runs startup bootcamps.</li></ul></article>
+      <article class="row"><div><h3>Owled Media</h3><p class="kind">Video Editor / Creative Director<br>Sept 2025 to Nov 2026, Bengaluru</p></div>
+        <ul>
+          <li>Contributed to 700+ videos in a high-volume team: launch films, IPL ads, documentaries, AI-driven films and CGI-based projects.</li>
+          <li>Took ideas from concept to final cut, covering visual direction, editing, motion graphics and storytelling.</li>
+          <li>Contributed to digital strategy and content IP across podcasts, YouTube and Instagram.</li>
+        </ul></article>
+      <article class="row"><div><h3>The Creative Cult</h3><p class="kind">Social Media &amp; Content Lead, presenter<br>Jun 2024 to Dec 2026</p></div>
+        <ul>
+          <li>Led creative direction for a cinema page on Instagram and YouTube.</li>
+          <li>Researched films, actors and directors, and turned the findings into hooks and scripts.</li>
+          <li>Presented on camera, then edited and published the videos.</li>
+        </ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="skills">
+  <div class="wrap">
+    <h2>Tools and training</h2>
+    <dl>
+      <div><dt>Video</dt><dd>Adobe Premiere Pro, DaVinci Resolve, scripting, storyboarding, on-camera presenting</dd></div>
+      <div><dt>Motion and design</dt><dd>After Effects, Photoshop, Illustrator, InDesign, Figma</dd></div>
+      <div><dt>3D and AI</dt><dd>Blender, 3D modelling, CGI, AI-assisted production</dd></div>
+      <div><dt>Education and awards</dt><dd>B.Tech in Computer Science, VIT Bhopal. Winner of the Warner Bros. India Superman Fan Art Contest.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="end" id="contact">
+  <section>
+    <div class="wrap">
+      <h2>Have a video that needs making?</h2>
+      <a class="mail" href="mailto:vansh110624@gmail.com">vansh110624@gmail.com</a>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/vanshxsharma/">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/thecreativecult.in/">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@TheCreativeCult-TCC">YouTube</a></li>
+        <li><a href="Vansh_Resume_Web.pdf">Resume (PDF)</a></li>
+      </ul>
+    </div>
+  </section>
+</footer>
+
+<script>
+/* ---------- LOOPING VIDEOS ----------
+   Put the videos in a folder called "reels", next to this file, named by position:
+   reels/1.mp4 is the first reel below, reels/2.mp4 the second, and so on to 9.
+   They play silently on a loop. Reels 1 to 5 also play inside the letters of the name.
+   If a video is missing, that card uses Instagram's own player instead. */
+
+/* ---------- EDIT YOUR REELS HERE ----------
+   id    = the code in the reel link: instagram.com/reel/THIS_PART/
+   date  = when it was posted
+   title = optional. Leave "" and the card shows only the date.
+   The first three show straight away; the rest open with the button. */
+const REELS = [
+  { id: "Delrrtpx-Pb", date: "17 Oct 2026", title: "Spider-Man" },
+  { id: "DeewxWdkxjO", date: "14 Oct 2026", title: "" },
+  { id: "DeRz_x8osXD", date: "9 Oct 2026",  title: "" },
+  { id: "DdJyk2mk4Kk", date: "11 Sep 2026", title: "" },
+  { id: "DcbcUhak3Fm", date: "24 Aug 2026", title: "" },
+  { id: "DcBgsUJztS2", date: "14 Aug 2026", title: "" },
+  { id: "Db3mEfmTIzR", date: "10 Aug 2026", title: "" },
+  { id: "DbbBtdYTDEW", date: "30 Jul 2026", title: "" },
+  { id: "DbTSQbCT07q", date: "27 Jul 2026", title: "" }
+];
+const FIRST = 3;
+
+const list = document.getElementById("reel-list");
+const more = document.getElementById("more");
+const linkFor = r => "https://www.instagram.com/reel/" + r.id + "/";
+
+REELS.forEach((r, i) => {
+  const card = document.createElement("article");
+  card.className = "reel";
+  card.hidden = i >= FIRST;
+  const a = document.createElement("a");
+  a.className = "poster"; a.href = linkFor(r); a.target = "_blank"; a.rel = "noopener";
+  const day = document.createElement("b"), go = document.createElement("span");
+  day.textContent = r.title || r.date.replace(/ \d{4}$/, "");
+  go.textContent = "Watch on Instagram";
+  if (r.title) { const d = document.createElement("span"); d.textContent = r.date; a.append(day, d, go); }
+  else { a.append(day, go); a.setAttribute("aria-label", "Watch the reel from " + r.date + " on Instagram"); }
+  card.append(a);
+  card._reel = r;
+  list.append(card);
+});
+
+if (REELS.length > FIRST) {
+  more.hidden = false;
+  more.textContent = "Show all " + REELS.length + " reels";
+  more.addEventListener("click", () => {
+    const rest = [...list.children].filter(c => c.hidden);
+    rest.forEach(c => c.hidden = false);
+    more.hidden = true;
+    rest[0].querySelector("a, button, iframe")?.focus({ preventScroll: true });
+  });
+}
+
+/* ---------- how it works (no need to edit) ---------- */
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fileFor = n => "reels/" + n + ".mp4";
+
+function makeVideo(n) {
+  const v = document.createElement("video");
+  v.muted = true; v.defaultMuted = true; v.loop = true; v.playsInline = true;
+  v.setAttribute("muted", ""); v.setAttribute("playsinline", "");
+  v.preload = "metadata"; v.src = fileFor(n);
+  return v;
+}
+
+/* Videos play only while they are on screen. */
+const seen = new IntersectionObserver(items => items.forEach(({ target: v, isIntersecting }) => {
+  if (isIntersecting && !v.dataset.held) v.play().catch(() => {});
+  else v.pause();
+}), { threshold: 0.2 });
+
+/* The name: open each letter as a window onto a reel. */
+const frames = [...document.querySelectorAll(".frame")], nameClips = [];
+const stop = document.getElementById("stop");
+frames.forEach((f, i) => {
+  const v = makeVideo(i + 1), path = f.querySelector("path");
+  v.tabIndex = -1;
+  if (calm) v.dataset.held = "1";
+  v.addEventListener("loadeddata", () => {
+    path.setAttribute("d", "M-600-600H800V1000H-600Z" + path.getAttribute("d"));
+    f.classList.add("on");
+    nameClips.push(v);
+    stop.hidden = false;
+    if (calm) stop.textContent = "Play the videos";
+    seen.observe(v);
+  }, { once: true });
+  v.addEventListener("timeupdate", () => {
+    const bar = f.querySelector("i"); bar.style.setProperty("--at", v.currentTime / v.duration || 0);
+  });
+  v.addEventListener("error", () => v.remove(), { once: true });
+  v.preload = "auto";
+  f.prepend(v);
+});
+stop.addEventListener("click", () => {
+  const playing = nameClips.some(v => !v.dataset.held);
+  nameClips.forEach(v => { if (playing) { v.dataset.held = "1"; v.pause(); } else { delete v.dataset.held; v.play().catch(() => {}); } });
+  stop.textContent = playing ? "Play the videos" : "Pause the videos";
+});
+
+/* The cards: looping video first, Instagram's player if there is no file,
+   and a plain link to the reel if Instagram is blocked. */
+let player;
+function loadPlayer() {
+  return player ||= new Promise((ok, fail) => {
+    const s = document.createElement("script");
+    s.src = "https://www.instagram.com/embed.js"; s.async = true;
+    s.onload = () => window.instgrm ? ok() : fail(); s.onerror = fail;
+    document.head.append(s);
+  });
+}
+function useInstagram(card) {
+  loadPlayer().then(() => {
+    const q = document.createElement("blockquote");
+    q.className = "instagram-media";
+    q.dataset.instgrmPermalink = linkFor(card._reel);
+    q.dataset.instgrmVersion = "14";
+    card.replaceChildren(q);
+    window.instgrm.Embeds.process();
+  }).catch(() => {});
+}
+function useVideo(card, n) {
+  const v = makeVideo(n), r = card._reel, name = r.title || "Reel from " + r.date;
+  v.addEventListener("error", () => useInstagram(card), { once: true });
+  v.addEventListener("loadedmetadata", () => {
+    const box = document.createElement("div"), ctl = document.createElement("div");
+    const play = document.createElement("button"), sound = document.createElement("button");
+    const under = document.createElement("div"), label = document.createElement("span"), a = document.createElement("a");
+    box.className = "clip"; ctl.className = "ctl"; under.className = "under";
+    play.type = sound.type = "button";
+    v.setAttribute("aria-label", name);
+    if (calm) v.dataset.held = "1";
+    const show = () => {
+      play.textContent = v.dataset.held ? "Play" : "Pause";
+      sound.textContent = v.muted ? "Sound on" : "Sound off";
+    };
+    const toggle = () => {
+      if (v.dataset.held) { delete v.dataset.held; v.play().catch(() => {}); } else { v.dataset.held = "1"; v.pause(); }
+      show();
+    };
+    play.onclick = toggle; v.onclick = toggle;
+    sound.onclick = () => {
+      const on = v.muted;
+      document.querySelectorAll(".clip video").forEach(o => { o.muted = true; o.dispatchEvent(new Event("quiet")); });
+      v.muted = !on;
+      if (on && v.dataset.held) toggle();
+      show();
+    };
+    v.addEventListener("quiet", show);
+    label.textContent = r.title ? r.title + ", " + r.date : r.date;
+    a.href = linkFor(r); a.target = "_blank"; a.rel = "noopener"; a.textContent = "Open on Instagram";
+    ctl.append(play, sound); box.append(v, ctl); under.append(label, a);
+    card.replaceChildren(box, under);
+    show();
+    seen.observe(v);
+  }, { once: true });
+}
+const near = new IntersectionObserver(items => items.forEach(({ target, isIntersecting }) => {
+  if (!isIntersecting) return;
+  near.unobserve(target);
+  useVideo(target, [...list.children].indexOf(target) + 1);
+}), { rootMargin: "400px" });
+[...list.children].forEach(c => near.observe(c));
+</script>
+</body>
+</html>
